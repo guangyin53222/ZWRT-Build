@@ -18,8 +18,8 @@ on:
   workflow_dispatch:
     inputs:
       # ---------- 默认勾选：这四台一次全编 ----------
-      dev_star_sg350h:
-        description: 'SG350H'
+      dev_star_zte_hx5_fm1pro:
+        description: 'zte_hx5_fm1pro'
         type: boolean
         default: true
       dev_zte_g7615:
