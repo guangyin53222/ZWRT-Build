@@ -10,7 +10,7 @@ define Package/tailscale-bin
   SECTION:=net
   CATEGORY:=Network
   TITLE:=Prebuilt Tailscale 1.106.7 (arm64)
-  DEPENDS:=+libc +libpthread +libstdcpp +ca-certificates
+  DEPENDS:=+libc +libpthread +ca-certificates +kmod-tun
 endef
 
 define Package/tailscale-bin/description
